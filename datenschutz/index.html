@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutzerklärung – U-Heft</title>
+<meta name="description" content="Datenschutzerklärung der App U-Heft und dieser Seite.">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="../img/icon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../"><img src="../img/icon.png" alt="" width="32" height="32">U-Heft</a>
+  <nav aria-label="Seiten"><a href="../#android">Testen</a><a href="../#hilfe">Hilfe</a><a href="../datenschutz/">Datenschutz</a></nav>
+</div></header>
+<main id="inhalt"><div class="wrap">
+<article class="text">
+<h1>Datenschutzerklärung – U-Heft</h1>
+<p>Stand: Dezember 2026</p>
+<h2>Verantwortlicher</h2>
+<p>Julius Georgi (privat, nicht gewerblich), Zerzabelshofstr. 53, 90480 Nürnberg, E-Mail: <a href="mailto:developer@georgi-development.de">developer@georgi-development.de</a></p>
+<h2>Kurzfassung</h2>
+<p>U-Heft speichert alle Angaben auf deinem Gerät. Es gibt kein Benutzerkonto, keine Werbung und keine Analyse- oder Tracking-Dienste. Sicherungen landen nur dort, wo du sie hinlegst, und sind mit deinem Wiederherstellungscode verschlüsselt. Es gibt keinen Server: Mit dem optionalen <strong>Familien-Sync</strong> gehen Daten nur verschlüsselt direkt zu einem gekoppelten Handy im selben WLAN. Ich erhalte keine Daten von dir oder deinem Kind.</p>
+<h2>Welche Daten die App verarbeitet</h2>
+<p>Du kannst in der App folgende Angaben zu deinem Kind erfassen: Vorname, optional Nachname, Geburtsdatum, Geschlecht, Angaben zur Geburt, Ergebnisse der Früherkennungsuntersuchungen aus dem Kinderuntersuchungsheft (U1–U9, Z1–Z6, Screenings), Körpermaße, Notizen, Beobachtungen zur Stuhlfarbe, Zahndurchbruch, Impfungen aus dem Impfausweis (Datum, Impfstoff, Chargennummer, Praxis – nur wenn die Funktion „Impfungen“ eingeschaltet ist) sowie Fotos von Heftseiten. Dabei handelt es sich um Gesundheitsdaten (Art. 9 DSGVO).</p>
+<p>Diese Daten werden <strong>nur auf deinem Gerät</strong> gespeichert – mit Familien-Sync zusätzlich auf den gekoppelten Handys (siehe unten):</p>
+<ul><li>Die Datenbank ist verschlüsselt (SQLite3MultipleCiphers). Der Schlüssel liegt im geschützten Speicher des Geräts (Android Keystore bzw. iOS-Schlüsselbund) und verlässt das Gerät nicht.</li><li>Fotos von Heftseiten werden verschlüsselt (AES-256-GCM) im privaten App-Speicher abgelegt und nicht in deiner Fotomediathek gespeichert.</li><li>Die Texterkennung beim Scannen läuft vollständig auf dem Gerät.</li><li>Die Daten der App gehen weder in System-Backups (Google-Konto, iCloud-Backup, Computer-Backup) noch in die Übertragung beim Gerätewechsel. Der Schlüssel bleibt auf dem Gerät; zum Umziehen dient die eigene, verschlüsselte Sicherung (unten).</li><li>Ist die App-Sperre eingeschaltet, zeigt der App-Umschalter keine Vorschau der App. Bildschirmfotos sind möglich, solange die App entsperrt ist (unter Android 12 und älter bleiben sie bei eingeschalteter Sperre gesperrt). Die App-Sperre schützt vor neugierigen Blicken auf das entsperrte Gerät; die Verschlüsselung der Daten hängt nicht von ihr ab.</li><li>Unverschlüsselte Zwischendateien (aufgenommene Fotos, geteilte PDFs) löscht die App nach der Verwendung. Bleibt nach einem Abbruch etwas liegen, entfernt die App geteilte PDFs beim nächsten Start und Fotos beim ersten Start nach einem Tag (so übersteht ein laufender Scan einen Neustart der App). Diese Dateien liegen im privaten Zwischenspeicher der App und gehen in kein Backup.</li></ul>
+<h2>Sicherung</h2>
+<p>Du kannst eine Sicherung einrichten. Dafür erzeugt die App einen zufälligen <strong>Wiederherstellungscode</strong>, den du notierst oder ausdruckst. Die Sicherungsdatei enthält alle Daten der App einschließlich der Heftfotos und ist vollständig mit diesem Code verschlüsselt (AES-256-GCM); ohne den Code ist sie nicht lesbar – auch nicht für mich.</p>
+<ul><li><strong>Automatische Sicherung:</strong> Die App schreibt die Datei in einen Ordner, den du auswählst (z. B. iCloud Drive, Nextcloud oder den Gerätespeicher) – nach Änderungen beim Verlassen und Öffnen der App. Es bleiben die drei neuesten Sicherungen und je die letzte der beiden Wochen davor. Liegt der Ordner bei einem Cloud-Anbieter, lädt dessen App die (verschlüsselte) Datei hoch; dafür gelten die Bedingungen dieses Anbieters. U-Heft selbst überträgt nichts.</li><li><strong>Sicherung teilen:</strong> Du kannst die Datei auch selbst weitergeben, z. B. per Dateien-App oder Nachricht.</li><li>Der Wiederherstellungscode wird zusätzlich im geschützten Speicher des Geräts abgelegt, damit automatische Sicherungen ohne Eingabe möglich sind.</li><li><strong>Ohne Wiederherstellungscode:</strong> Auf ausdrücklichen Wunsch (Warnhinweis mit Bestätigung) sichert die App auch ohne Code. Die Datei ist dann <strong>nicht geschützt</strong>: Wer sie hat, kann mit der U-Heft-App alle Daten lesen. Ein später eingerichteter Code gilt für alle neuen Sicherungen.</li><li><strong>Wiederherstellen</strong> ersetzt alle Daten auf dem Gerät durch die der Sicherung.</li></ul>
+<h2>Familien-Sync (optional)</h2>
+<p>Mit dem Familien-Sync arbeiten mehrere Handys (z. B. beider Eltern) am selben U-Heft. Er ist aus, bis du in den Einstellungen ein zweites Handy koppelst: Ein Handy zeigt einen QR-Code, das andere scannt ihn. Ein Konto, eine E-Mail-Adresse oder eine Telefonnummer brauchst du nicht, und <strong>es gibt keinen Server</strong> – auch ich erhalte keine Daten.</p>
+<ul><li><strong>Direkt von Handy zu Handy:</strong> Die gekoppelten Handys gleichen sich ab, sobald beide im selben WLAN sind (oder eins den Hotspot des anderen nutzt) und U-Heft auf beiden Handys geöffnet ist – im Hintergrund wird nicht abgeglichen. Verbindungen baut die App nur zu Adressen im lokalen Netz auf.</li><li><strong>Verschlüsselt:</strong> Jede Verbindung ist mit dem Noise-Protokoll verschlüsselt und auf die gekoppelten Handys beschränkt. Andere Geräte im WLAN können nichts mitlesen oder einschleusen. Sie sehen nur, dass dort ein U-Heft läuft (eine zufällige Kennung), und wann zwei Handys sich abgleichen.</li><li><strong>Gerätesuche:</strong> Damit sich die Handys finden, macht sich die App im lokalen Netz sichtbar (Bonjour bzw. Android NSD, Teil des Betriebssystems). Unter iOS fragt das System einmal nach „Lokales Netzwerk“.</li><li><strong>Entfernen:</strong> Entfernst du ein Handy, bekommt es keine neuen Daten mehr. Was schon darauf ist, bleibt dort.</li></ul>
+<p>Rechtsgrundlage: Die Übertragung erfolgt ausschließlich zwischen deinen bzw. euren Geräten und unter eurer Kontrolle. Eine Übermittlung an mich oder Dritte findet nicht statt.</p>
+<h2>Erinnerungen</h2>
+<p>Schaltest du Erinnerungen ein, plant die App lokale Mitteilungen des Betriebssystems (Beginn des empfohlenen Zeitraums einer Untersuchung, Vorabend eines eingetragenen Termins, Impfungen laut Impfkalender). Titel und Text der geplanten Mitteilungen speichert das Betriebssystem bzw. die App bis zur Anzeige unverschlüsselt im privaten App-Speicher. Ist die App-Sperre eingeschaltet, enthalten Mitteilungen weder Namen noch Untersuchung („Neue Erinnerung im U-Heft“). Auf dem gesperrten Bildschirm zeigt Android den Text nur, wenn du das in den Systemeinstellungen erlaubst. Es wird nichts über das Internet verschickt.</p>
+<p>Rechtsgrundlage: Die Verarbeitung erfolgt ausschließlich auf deinem Gerät und unter deiner Kontrolle. Eine Übermittlung an mich oder Dritte findet nicht statt.</p>
+<h2>Berechtigungen</h2>
+<ul><li><strong>Kamera bzw. Fotos:</strong> nur wenn du eine Heftseite scannst oder auswählst.</li><li><strong>Biometrie (Fingerabdruck, Gesichtserkennung, Gerätecode):</strong> nur wenn du die App-Sperre aktivierst. Die biometrischen Daten verarbeitet ausschließlich das Betriebssystem.</li><li><strong>Kalender:</strong> nur wenn du einen Termin aktiv in deinen Kalender übernimmst (über die Kalender-App des Systems).</li><li><strong>Mitteilungen:</strong> nur wenn du Erinnerungen einschaltest. Unter Android zusätzlich „Nach dem Neustart ausführen“, damit geplante Erinnerungen einen Neustart des Geräts überstehen.</li><li><strong>Ordnerzugriff:</strong> nur auf den Ordner, den du für Sicherungen auswählst.</li><li><strong>Netzwerk (Android: „Internet“, iOS: „Lokales Netzwerk“):</strong> nur für den Familien-Sync im lokalen Netz. Ohne gekoppeltes Handy baut die App keine Verbindung auf; ins Internet verbindet sie sich nie.</li></ul>
+<h2>Weitergabe durch dich</h2>
+<p>Wenn du eine Teilnahmekarte oder eine Heft-Zusammenfassung als PDF teilst, entscheidest du selbst, an wen. Die Teilnahmekarte enthält bewusst keine Untersuchungsergebnisse. Nur wenn du „Masernschutz auf der Teilnahmekarte“ ausdrücklich einschaltest, stehen dort zusätzlich die von dir eingetragenen Daten der Masern-Impfungen.</p>
+<h2>Speicherdauer und Löschung</h2>
+<p>Die Daten bleiben gespeichert, bis du sie in der App löschst oder die App deinstallierst. Was du löschst, entfernt die App endgültig; frühere Fassungen geänderter Einträge bewahrt sie nicht auf. Entfernst du ein Kind, werden alle zugehörigen Einträge und Heftfotos gelöscht. Mit der Deinstallation werden alle Daten und der Schlüssel unwiderruflich entfernt. Mit Familien-Sync löschen sich Einträge beim nächsten Abgleich auch auf den gekoppelten Handys. Sicherungsdateien in deinem Ordner bleiben erhalten, bis du sie selbst löschst oder die automatische Sicherung sie aussortiert – Sicherungen von vor dem Löschen enthalten die gelöschten Daten noch.</p>
+<h2>Vertrieb über App-Stores</h2>
+<p>U-Heft ist kostenlos. Beim Herunterladen über Google Play bzw. den App Store verarbeiten Google bzw. Apple Daten in eigener Verantwortung (z. B. Kontodaten, Absturzberichte des Betriebssystems, sofern du diese erlaubt hast). Ich erhalte dabei keine Daten aus der App, nur zusammengefasste Statistiken der Stores (z. B. Anzahl der Installationen). Die App enthält keine Kauf- oder Bezahlfunktion. Es gelten die Datenschutzbestimmungen von Google bzw. Apple.</p>
+<h2>Diese Website</h2>
+<p>Die Projektseite liegt bei GitHub Pages (GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA). Beim Aufruf verarbeitet GitHub technisch nötige Daten wie deine IP-Adresse, Datum und Uhrzeit und die aufgerufene Seite, um die Seite auszuliefern und gegen Angriffe zu schützen. Dabei können Daten in die USA übertragen werden; GitHub nimmt am EU-US Data Privacy Framework teil. Rechtsgrundlage ist mein berechtigtes Interesse an einer sicheren Bereitstellung der Seite (Art. 6 Abs. 1 lit. f DSGVO). Näheres in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener noreferrer">Datenschutzerklärung von GitHub</a>. Die Seite setzt keine Cookies, lädt keine Schriften oder Skripte von Dritten und nutzt keine Analyse.</p>
+<h2>Deine Rechte</h2>
+<p>Da ich keine personenbezogenen Daten aus der App erhalte, kann ich keine Auskunft über gespeicherte Daten geben – alle Daten liegen bei dir. Bei Fragen erreichst du mich unter <a href="mailto:developer@georgi-development.de">developer@georgi-development.de</a>. Du hast das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren.</p>
+</article>
+</div></main>
+<footer class="bottom"><div class="wrap">
+  <p>U-Heft – ein privates, nicht kommerzielles Projekt von Julius Georgi.</p>
+  <p><a href="../impressum/">Impressum</a> · <a href="../datenschutz/">Datenschutz</a></p>
+</div></footer>
+</body>
+</html>
