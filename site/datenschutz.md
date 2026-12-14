@@ -163,6 +163,15 @@ TestFlight (Art. 6 Abs. 1 lit. a DSGVO). Du kannst die Gruppe jederzeit verlasse
 eine E-Mail an developer@georgi-development.de genügt, und ich entferne dich sofort. Endet der Test, lösche ich die
 Gruppe und entferne die Tester.
 
+## Spenden
+
+Wer das Projekt unterstützen möchte, kann freiwillig über [Liberapay](https://liberapay.com/u-heft) spenden. Die App
+selbst enthält keinen Spendenaufruf und keine Bezahlfunktion, und Spenden bringen keine Vorteile. Liberapay ist eine
+gemeinnützige Plattform aus Frankreich; die Zahlung läuft über PayPal (PayPal (Europe) S.à r.l. et Cie, S.C.A.,
+22–24 Boulevard Royal, L-2449 Luxemburg). Beide verarbeiten deine Angaben in eigener Verantwortung. Ich sehe dabei den
+Betrag und deinen Namen bei Liberapay; über PayPal können mir außerdem dein Name und deine E-Mail-Adresse übermittelt
+werden. Ich nutze diese Angaben nur, um die Spende zuzuordnen, und gebe sie nicht weiter (Art. 6 Abs. 1 lit. b DSGVO).
+
 ## Deine Rechte
 
 Aus der App selbst erhalte ich keine personenbezogenen Daten – sie liegen nur bei dir, und du kannst sie in der App

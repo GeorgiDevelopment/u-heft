@@ -37,6 +37,11 @@ Namen oder Messwerte. Änderungen kannst du als Pull Request vorschlagen; was ü
 Bedingungen für Beiträge stehen in der Vorlage, die beim Pull Request erscheint. Sicherheitslücken bitte vertraulich
 melden: [SECURITY.md](.github/SECURITY.md).
 
+## Unterstützen
+
+Wenn du das Projekt unterstützen möchtest: [liberapay.com/u-heft](https://liberapay.com/u-heft). Spenden sind
+freiwillig und ohne Gegenleistung, alle Funktionen bleiben für alle kostenlos.
+
 ## In English
 
 U-Heft is a free, open-source Flutter app (Android and iOS) for German parents: a digital, encrypted copy of the
