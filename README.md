@@ -33,14 +33,15 @@ Voraussetzungen: Flutter 3.50 / Dart 3.13, Xcode 26 (iOS 15.5+), Android SDK (mi
 ## Fehler und Ideen
 
 Fehler und Ideen gern als [Issue](https://github.com/GeorgiDevelopment/u-heft/issues) – bitte ohne Fotos des Hefts,
-Namen oder Messwerte. Pull Requests nehme ich nicht an. Sicherheitslücken bitte vertraulich melden:
-[SECURITY.md](.github/SECURITY.md).
+Namen oder Messwerte. Änderungen kannst du als Pull Request vorschlagen; was übernommen wird, entscheide ich. Die
+Bedingungen für Beiträge stehen in der Vorlage, die beim Pull Request erscheint. Sicherheitslücken bitte vertraulich
+melden: [SECURITY.md](.github/SECURITY.md).
 
 ## In English
 
 U-Heft is a free, open-source Flutter app (Android and iOS) for German parents: a digital, encrypted copy of the
 yellow child health booklet (*Kinderuntersuchungsheft*). It works fully offline – no account, no server, no tracking.
-The app is in German. Bug reports are welcome as issues; pull requests are not accepted.
+The app is in German. Bug reports are welcome as issues; pull requests are welcome as suggestions.
 
 ## Lizenz
 

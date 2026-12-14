@@ -31,7 +31,7 @@ fi
 [ -n "$(git rev-list "$range")" ] || { echo "Nichts Neues für $remote."; }
 
 step "Gesperrte Pfade"
-blocked='^(docs/|vorlage/|\.claude/|\.vscode/)|(^|/)(AGENTS|CLAUDE|CONTRIBUTING)\.md$|(^|/)(key\.properties|google-services\.json|GoogleService-Info\.plist)$|\.(jks|keystore|p8|p12|mobileprovision)$|(^|/)\.env$|(^|/)service[-_]account[^/]*\.json$'
+blocked='^(docs/|vorlage/|\.claude/|\.vscode/)|(^|/)(AGENTS|CLAUDE)\.md$|(^|/)(key\.properties|google-services\.json|GoogleService-Info\.plist)$|\.(jks|keystore|p8|p12|mobileprovision)$|(^|/)\.env$|(^|/)service[-_]account[^/]*\.json$'
 if hits=$(git ls-tree -r --name-only HEAD | grep -E "$blocked"); then
   echo "$hits"; fail "Diese Dateien gehören nicht ins öffentliche Repo."
 fi
