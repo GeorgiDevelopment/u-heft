@@ -165,12 +165,12 @@ Gruppe und entferne die Tester.
 
 ## Spenden
 
-Wer das Projekt unterstützen möchte, kann freiwillig über [Liberapay](https://liberapay.com/u-heft) spenden. Die App
-selbst enthält keinen Spendenaufruf und keine Bezahlfunktion, und Spenden bringen keine Vorteile. Liberapay ist eine
-gemeinnützige Plattform aus Frankreich; die Zahlung läuft über PayPal (PayPal (Europe) S.à r.l. et Cie, S.C.A.,
-22–24 Boulevard Royal, L-2449 Luxemburg). Beide verarbeiten deine Angaben in eigener Verantwortung. Ich sehe dabei den
-Betrag und deinen Namen bei Liberapay; über PayPal können mir außerdem dein Name und deine E-Mail-Adresse übermittelt
-werden. Ich nutze diese Angaben nur, um die Spende zuzuordnen, und gebe sie nicht weiter (Art. 6 Abs. 1 lit. b DSGVO).
+Wer das Projekt unterstützen möchte, kann freiwillig über [Ko-fi](https://ko-fi.com/uheft) spenden. Die App selbst
+enthält keinen Spendenaufruf und keine Bezahlfunktion, und Spenden bringen keine Vorteile. Ko-fi (Ko-fi Labs Limited,
+Vereinigtes Königreich) stellt die Spendenseite bereit; die Zahlung läuft über PayPal (PayPal (Europe) S.à r.l. et
+Cie, S.C.A., 22–24 Boulevard Royal, L-2449 Luxemburg). Beide verarbeiten deine Angaben in eigener Verantwortung. Ich
+sehe dabei den Betrag, den Namen, den du bei Ko-fi angibst, und eine Nachricht, falls du eine schreibst; über PayPal
+können mir außerdem dein Name und deine E-Mail-Adresse übermittelt werden. Ich nutze diese Angaben nur, um die Spende zuzuordnen, und gebe sie nicht weiter (Art. 6 Abs. 1 lit. b DSGVO).
 
 ## Deine Rechte
 

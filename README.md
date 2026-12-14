@@ -39,8 +39,8 @@ melden: [SECURITY.md](.github/SECURITY.md).
 
 ## Unterstützen
 
-Wenn du das Projekt unterstützen möchtest: [liberapay.com/u-heft](https://liberapay.com/u-heft). Spenden sind
-freiwillig und ohne Gegenleistung, alle Funktionen bleiben für alle kostenlos.
+Wenn du das Projekt unterstützen möchtest: [ko-fi.com/uheft](https://ko-fi.com/uheft). Spenden sind freiwillig und
+ohne Gegenleistung, alle Funktionen bleiben für alle kostenlos.
 
 ## In English
 
