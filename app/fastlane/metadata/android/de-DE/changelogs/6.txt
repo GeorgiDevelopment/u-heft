@@ -1,0 +1,4 @@
+Scannen verbessert
+• Stempel und schräg eingeklebte Etiketten werden besser gelesen
+• Text unter farbigen Praxisstempeln wird wieder erkannt
+• Zahlen aus Stempeln (z. B. Telefonnummer) landen nicht mehr bei Gewicht oder Größe

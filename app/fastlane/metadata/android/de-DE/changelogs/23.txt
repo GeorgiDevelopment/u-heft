@@ -1,0 +1,5 @@
+Verbesserungen aus dem Test
+• Sicherung: Probleme mit dem Ordner werden jetzt angezeigt statt still übergangen; „Seitdem nichts geändert“ zeigt, wenn keine neue Sicherung nötig ist
+• Familien-Sync: klarer Hinweis, dass nur bei geöffneter App auf beiden Handys abgeglichen wird
+• Bildschirmfotos sind möglich, solange die App entsperrt ist
+• Zähne und Stuhlfarbkarte: nur noch Festhalten, keine Durchbruchszeiten oder Bewertungen

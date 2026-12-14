@@ -1,0 +1,2 @@
+Fehlerbehebung:
+• Absturz beim Scannen (Kamera und Fotos) unter Android behoben

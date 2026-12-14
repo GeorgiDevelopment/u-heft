@@ -1,0 +1,135 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Update-PRs für U-Heft",
+  "extends": [
+    "config:recommended",
+    ":dependencyDashboard"
+  ],
+  "dependencyDashboard": {
+    "title": "Abhängigkeiten – Übersicht (Renovate)"
+  },
+  "timezone": "Europe/Berlin",
+  "labels": [
+    "abhängigkeiten"
+  ],
+  "prConcurrentLimit": 5,
+  "prHourlyLimit": 0,
+  "minimumReleaseAge": "3 days",
+  "internalChecksFilter": "strict",
+  "semanticCommits": "enabled",
+  "semanticCommitType": "chore",
+  "semanticCommitScope": "abhängigkeiten",
+  "branchPrefix": "renovate/",
+  "enabledManagers": [
+    "pub",
+    "gradle",
+    "gradle-wrapper",
+    "bundler"
+  ],
+  "automerge": false,
+  "osvVulnerabilityAlerts": true,
+  "vulnerabilityAlerts": {
+    "enabled": true,
+    "labels": [
+      "sicherheit"
+    ],
+    "minimumReleaseAge": null,
+    "semanticCommitType": "fix",
+    "semanticCommitScope": "sicherheit"
+  },
+  "lockFileMaintenance": {
+    "enabled": true,
+    "schedule": [
+      "before 9am on the first day of the month"
+    ]
+  },
+  "packageRules": [
+    {
+      "description": "pubspec.yaml zeigt die genutzte Version (wie bisher von Hand gepflegt)",
+      "matchManagers": [
+        "pub"
+      ],
+      "rangeStrategy": "bump"
+    },
+    {
+      "description": "Dart- und Flutter-SDK-Grenze nur zusammen mit flutter upgrade von Hand anheben",
+      "matchManagers": [
+        "pub"
+      ],
+      "matchDepNames": [
+        "dart",
+        "flutter"
+      ],
+      "enabled": false
+    },
+    {
+      "description": "Flutter-Gradle-Plugin kommt mit dem Flutter-SDK, nicht aus Maven",
+      "matchDepNames": [
+        "dev.flutter.flutter-plugin-loader"
+      ],
+      "enabled": false
+    },
+    {
+      "description": "Kleine Updates in einem PR pro Woche",
+      "matchManagers": [
+        "pub",
+        "gradle"
+      ],
+      "matchUpdateTypes": [
+        "patch",
+        "minor"
+      ],
+      "groupName": "kleine Updates"
+    },
+    {
+      "matchPackageNames": [
+        "drift",
+        "drift_dev"
+      ],
+      "groupName": "drift"
+    },
+    {
+      "matchPackageNames": [
+        "/^local_auth/"
+      ],
+      "groupName": "local_auth"
+    },
+    {
+      "matchManagers": [
+        "bundler"
+      ],
+      "groupName": "fastlane",
+      "schedule": [
+        "before 9am on the first day of the month"
+      ]
+    },
+    {
+      "description": "Android-Toolchain (Gradle, AGP, Kotlin) zusammen",
+      "matchManagers": [
+        "gradle-wrapper"
+      ],
+      "groupName": "Android-Toolchain"
+    },
+    {
+      "matchDepNames": [
+        "com.android.application",
+        "org.jetbrains.kotlin.android"
+      ],
+      "groupName": "Android-Toolchain"
+    },
+    {
+      "description": "ONNX Runtime bewusst auf 1.23.x fixiert (ab 1.24 deutlich größer)",
+      "matchPackageNames": [
+        "com.microsoft.onnxruntime:onnxruntime-android"
+      ],
+      "allowedVersions": "<1.24"
+    },
+    {
+      "description": "qr bleibt auf 3.x, bis pdf/barcode qr 4 erlauben (barcode verlangt qr ^3)",
+      "matchPackageNames": [
+        "qr"
+      ],
+      "allowedVersions": "<4.0.0"
+    }
+  ]
+}

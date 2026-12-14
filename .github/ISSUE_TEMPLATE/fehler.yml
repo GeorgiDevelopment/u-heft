@@ -1,0 +1,44 @@
+name: Fehler melden
+description: Etwas funktioniert nicht wie erwartet.
+labels: [fehler]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Bitte keine Gesundheitsdaten:** keine Fotos des Hefts, keine Namen, Geburtsdaten oder Messwerte echter
+        Kinder – auch nicht auf Screenshots. Erfundene Werte reichen.
+  - type: textarea
+    id: was
+    attributes:
+      label: Was ist passiert?
+      description: Und was hättest du erwartet?
+    validations:
+      required: true
+  - type: textarea
+    id: schritte
+    attributes:
+      label: Schritte zum Nachstellen
+      placeholder: |
+        1. …
+        2. …
+  - type: input
+    id: version
+    attributes:
+      label: App-Version
+      description: Einstellungen → Über U-Heft
+    validations:
+      required: true
+  - type: input
+    id: geraet
+    attributes:
+      label: Gerät und Betriebssystem
+      placeholder: z. B. Pixel 8, Android 16 / iPhone 15, iOS 26
+    validations:
+      required: true
+  - type: checkboxes
+    id: datenschutz
+    attributes:
+      label: Datenschutz
+      options:
+        - label: Mein Bericht enthält keine echten Gesundheitsdaten.
+          required: true

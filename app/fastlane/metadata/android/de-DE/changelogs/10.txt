@@ -1,0 +1,6 @@
+Impftermine und neue Übersicht
+• Termine je Impfdosis mit Erinnerung am Vorabend und Kalender-Export
+• Impfungen erscheinen in der Zeitleiste, mit Filter für U-Untersuchungen, Zahnarzt und Impfungen
+• Die Übersicht zeigt, was als Nächstes ansteht
+• Untersuchungen und Impfungen lassen sich auslassen und wieder aufnehmen
+• Sicherung auf ausdrücklichen Wunsch auch ohne Wiederherstellungscode

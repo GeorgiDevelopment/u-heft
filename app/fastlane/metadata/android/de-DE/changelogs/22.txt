@@ -1,0 +1,3 @@
+Technische Aktualisierung
+• Aktualisierte Bibliotheken, unter anderem für Erinnerungen
+• Kleinere Verbesserungen im Hintergrund

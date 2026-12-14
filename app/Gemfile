@@ -1,0 +1,4 @@
+# Store-Uploads über die APIs von Google Play und App Store Connect (tool/release.sh).
+source "https://rubygems.org"
+
+gem "fastlane", "~> 2.240"

@@ -1,0 +1,10 @@
+[
+  {"shot": "1_uebersicht", "title": "Die nächste Untersuchung immer im Blick", "subtitle": "Zeitraum, Termin und Erinnerung – auf einen Blick"},
+  {"shot": "2_vorsorge", "title": "Alle U- und Zahnarzttermine", "subtitle": "Automatisch aus dem Geburtsdatum – bis zur J1"},
+  {"shot": "3_ergebnis", "title": "Ergebnisse klar und verständlich", "subtitle": "Aus dem gelben Heft, mit Körpermaßen"},
+  {"shot": "4_scan", "title": "Heftseite fotografieren", "subtitle": "Die App liest mit – direkt auf dem Gerät"},
+  {"shot": "5_wachstum", "title": "Wachstum als Kurve", "subtitle": "Gewicht, Größe, Kopfumfang und BMI"},
+  {"shot": "6_impfungen", "title": "Impfkalender der STIKO", "subtitle": "Impfungen eintragen, Empfehlungen im Blick"},
+  {"shot": "7_einstellungen", "title": "Privat und gesichert", "subtitle": "Ohne Cloud und Konto, verschlüsselte Sicherung"},
+  {"shot": "8_familie", "title": "Zu zweit am selben Heft", "subtitle": "Einmal per QR koppeln – direkt, ohne Server"}
+]

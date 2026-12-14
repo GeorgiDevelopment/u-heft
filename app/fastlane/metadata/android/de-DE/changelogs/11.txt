@@ -1,0 +1,7 @@
+Einfacher eintragen, ruhiger lesen
+• Termine: Kalender mit markiertem empfohlenem Zeitraum, jeder Tag wählbar, immer mit Uhrzeit
+• Impfungen: fällige Impfstoffe sind schon angehakt, ein Tipp speichert alle
+• Kurze Impfstoff-Namen (6-fach, MMR, Tdap …)
+• Einträge zum Ändern antippen – auch Fragen, Stuhlkarte, Zähne
+• Nichts mehr verdeckt, einheitliche Schriften, Erklärungen hinter (i)
+• Selbst kombinierte Impfeinträge werden beim Update entfernt – bitte neu eintragen

@@ -1,0 +1,3 @@
+# Zugangsdaten nie im Repo: tool/release.sh lädt sie aus ~/.georgi-development/uheft/release.env.
+package_name("de.georgidevelopment.uheft")
+app_identifier("de.georgidevelopment.uheft")

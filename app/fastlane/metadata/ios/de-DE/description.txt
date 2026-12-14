@@ -1,0 +1,72 @@
+Das gelbe Kinderuntersuchungsheft – übersichtlich auf deinem Handy.
+
+U-Heft zeigt dir auf einen Blick, welche Vorsorgeuntersuchung für dein Kind als Nächstes ansteht, bis wann sie empfohlen ist und was dabei untersucht wird. Ergebnisse aus dem Heft trägst du in Sekunden ein oder fotografierst die Seite einfach ab.
+
+Alle Termine automatisch
+• U1 bis U9, U7a und die zahnärztlichen Untersuchungen Z1 bis Z6, dazu die J1
+• Neugeborenen-Screenings (Hörtest, Stoffwechsel, Pulsoxymetrie, Hüfte)
+• Zeitfenster und letzte Möglichkeit werden aus dem Geburtsdatum berechnet
+• Termin eintragen und in den Kalender übernehmen
+• Nach dem Termin genügt ein Tipp – das Datum wird übernommen
+
+Erinnerungen
+• Wenn der empfohlene Zeitraum beginnt und eine Woche vor dem Ende
+• Am Abend vor einem eingetragenen Termin
+• Wenn laut Impfkalender eine Impfung ansteht
+• Ganz ohne Internet – mit App-Sperre ohne Namen auf dem Sperrbildschirm
+
+Impfungen
+• Impfkalender der STIKO 2026 für dein Kind – mit RSV-Prophylaxe und Schema für Frühgeborene
+• Impfungen aus dem Impfausweis eintragen, mit Kombi-Vorlagen und Chargennummer
+• Neutrale Hinweise, was laut Impfkalender als Nächstes empfohlen ist
+• Termin auf Wunsch zusammen mit der U-Untersuchung legen
+• Lässt sich in den Einstellungen abschalten
+
+Ergebnisse übersichtlich
+• Vorbereitung und Ergebnis auf einer Seite – was gerade dran ist, steht oben
+• Gesamtergebnis zuerst, auch bei den Screenings – danach nur das, was im Heft angekreuzt ist
+• Entwicklungsschritte einfach abhaken, die dein Kind schon kann
+• Fachbegriffe werden in einfacher Sprache erklärt
+• Die Originalseiten des Hefts sind immer dabei
+
+Heft abfotografieren
+• Die App erkennt die Seite und schlägt Datum, Gewicht, Größe und Kopfumfang vor
+• Du prüfst alles, bevor etwas gespeichert wird
+• Die Texterkennung läuft vollständig auf deinem Gerät
+
+Wachstum im Blick
+• Verlauf von Gewicht, Größe, Kopfumfang und BMI als Kurve
+• Korrigiertes Alter für Frühgeborene
+
+Außerdem
+• Stuhlfarbkarte: Beobachtungen zur Karte im Heft festhalten
+• Zahndurchbruch der Milchzähne
+• Fragen für den nächsten Termin notieren
+• Teilnahmekarte als PDF für Kita und Schule – ohne Befunde, Masernschutz nur auf Wunsch
+• Zusammenfassung des Hefts als PDF
+• Mehrere Kinder
+
+Sicherung
+• Verschlüsselt mit deinem persönlichen Wiederherstellungscode
+• Automatisch in einen Ordner deiner Wahl, z. B. iCloud Drive oder deinen Cloud-Speicher
+• Auf einem neuen Gerät in wenigen Schritten wiederherstellen
+
+Zu zweit am selben Heft
+• Beide Eltern koppeln ihre Handys einmal per QR-Code
+• Danach gleichen sie sich im selben WLAN automatisch ab – direkt von Handy zu Handy, ohne Server und ohne Konto
+• Verschlüsselt, auch die Fotos des Hefts
+• iPhone und Android lassen sich mischen
+
+Deine Daten bleiben bei dir
+• Kein Konto, keine Cloud, kein Server, keine Werbung, keine Analyse
+• Netzwerk nur für den Familien-Sync im eigenen WLAN – nie ins Internet
+• Datenbank und Fotos sind auf dem Gerät verschlüsselt
+• Optional mit Fingerabdruck oder Gerätecode gesperrt
+
+Kostenlos
+• Keine Werbung, kein Abo, keine In-App-Käufe
+• Alle Funktionen inklusive
+
+Hinweis: U-Heft ist eine persönliche Kopie deines Kinderuntersuchungshefts. Die App stellt keine Diagnosen und ersetzt nicht das Gespräch mit deiner Kinderärztin oder deinem Kinderarzt. Sie ist kein offizielles Angebot des Gemeinsamen Bundesausschusses oder einer Krankenkasse. Das gedruckte Heft bleibt das Original.
+
+Ein privates, nicht kommerzielles Projekt von Julius Georgi.

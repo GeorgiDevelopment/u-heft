@@ -1,0 +1,6 @@
+Impfungen übersichtlicher
+• Was du jetzt nachholen kannst, steht zusammen – ein Termin für alles
+• Keine Nachholfristen mehr, die viele Jahre in der Zukunft liegen
+• Folgeimpfungen mit passendem Datum (Mindestabstand zur vorherigen)
+• Geimpft, gemessen oder durchgeführt: nur Tage bis heute wählbar
+• Unplausible Messwerte werden deutlich gemeldet, Löschen mit Rückfrage

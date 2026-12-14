@@ -1,0 +1,12 @@
+# Lokal, nicht ins Repo
+.claude/
+.vscode/
+.idea/
+.DS_Store
+# Blanko-Heft des G-BA (fremdes Werk) liegt außerhalb des Repos
+vorlage/
+
+# Private Entwickler-Doku (liegt in Obsidian) und lokale Agenten-Anleitung
+/.doku
+/CLAUDE.md
+/AGENTS.md

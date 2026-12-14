@@ -1,0 +1,7 @@
+Zuverlässiger
+• Erinnerungen werden beim Öffnen der App immer neu geplant
+• Neu: Test-Erinnerung in den Einstellungen
+• Sicherung jetzt auch beim Verlassen der App, sobald sich etwas geändert hat
+Mehr Schutz
+• Bei App-Sperre keine Vorschau im App-Umschalter
+• Daten gehen nicht in System-Backups – Umzug über die eigene Sicherung

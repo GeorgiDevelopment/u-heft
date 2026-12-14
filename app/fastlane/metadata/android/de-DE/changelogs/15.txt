@@ -1,0 +1,2 @@
+Fehlerbehebung: Sicherung in Nextcloud
+• Automatische Sicherungen in einen Nextcloud-Ordner schlugen unter Android fehl – jetzt landen sie vollständig in deiner Nextcloud

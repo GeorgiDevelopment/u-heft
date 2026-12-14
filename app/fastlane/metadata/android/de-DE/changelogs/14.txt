@@ -1,0 +1,5 @@
+Familien-Sync: zu zweit am selben U-Heft
+• Beide Eltern koppeln ihre Handys einmal per QR-Code
+• Danach gleichen sie sich im selben WLAN automatisch ab – direkt, verschlüsselt, ohne Server und ohne Konto
+• Gleichzeitige Änderungen werden zusammengeführt, auch die Fotos des Hefts kommen mit
+• Neues Handy: im Start „Vom Handy des anderen Elternteils übernehmen“

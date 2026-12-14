@@ -1,0 +1,10 @@
+Neu: Erinnerungen
+• Beginn des empfohlenen Zeitraums, Vorabend des Termins, Impfungen laut Impfkalender
+• Ganz ohne Internet; bei App-Sperre ohne Namen
+Neu: Sicherung
+• Verschlüsselt mit deinem Wiederherstellungscode
+• Automatisch in einen Ordner deiner Wahl, z. B. Cloud-Speicher
+• Wiederherstellen auf einem neuen Gerät
+Außerdem:
+• J1 (Jugendgesundheitsuntersuchung) als Termin
+• Große Schrift und verständlichere Fehlermeldungen

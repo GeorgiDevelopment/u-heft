@@ -1,0 +1,5 @@
+Termine leichter ändern
+• Geplanten Termin entfernen, ohne einen neuen anzugeben – die Untersuchung bleibt vorgesehen
+• Auch künftige Impftermine lassen sich entfernen
+• Alle Auswahlfenster lassen sich nach unten wegwischen und nehmen nicht mehr die volle Höhe ein
+• Kalender und Uhrzeit kompakter

@@ -1,0 +1,45 @@
+# Baut die Projektseite aus site/ (mit site/datenschutz.md) und veröffentlicht sie auf GitHub Pages.
+# Nur Python-Standardbibliothek, keine Geheimnisse. Einstellung im Repo: Settings → Pages → Source „GitHub Actions“.
+# Vor dem ersten Lauf die Actions auf Commit-SHAs festlegen.
+name: Projektseite
+
+on:
+  push:
+    branches: [main]
+    paths: [site/**, .github/workflows/pages.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - run: python3 site/build.py
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site/public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

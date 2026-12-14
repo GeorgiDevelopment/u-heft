@@ -1,0 +1,16 @@
+name: Idee oder Wunsch
+description: Vorschlag für eine neue Funktion oder Verbesserung.
+labels: [idee]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        U-Heft bleibt offline, ohne Konto und ohne Server und stellt keine Diagnosen. Wünsche in diese Richtung
+        (Cloud, Bewertung von Messwerten) nehmen wir nicht auf.
+  - type: textarea
+    id: wunsch
+    attributes:
+      label: Worum geht es?
+      description: Welches Problem soll gelöst werden? Wie stellst du dir das vor?
+    validations:
+      required: true

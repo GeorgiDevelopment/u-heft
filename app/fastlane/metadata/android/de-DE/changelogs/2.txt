@@ -1,0 +1,8 @@
+Besser scannen unter Android:
+• Neue Texterkennung (PaddleOCR) – auch schräge und schattige Fotos werden erkannt
+• Seite zuschneiden mit automatisch erkannten Ecken
+• Mehrere Seiten in einem Durchgang, „Alle übernehmen“
+Außerdem:
+• Dunkelmodus besser lesbar, doppelte Felder entfernt
+• App-Sperre: kein Schloss mehr, wenn sie aus ist; deutsche Dialogtexte
+• Datum lässt sich als 05.03.2026 eintippen

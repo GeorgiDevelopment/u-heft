@@ -1,0 +1,3 @@
+Technische Aktualisierung
+• Neue Flutter-Version und aktualisierte Bibliotheken
+• Kleinere Verbesserungen im Hintergrund

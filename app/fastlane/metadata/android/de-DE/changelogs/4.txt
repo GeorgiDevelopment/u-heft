@@ -1,0 +1,9 @@
+Neu: Impfungen
+• Impfkalender der STIKO 2026 für dein Kind – inkl. RSV-Prophylaxe und MenACWY
+• Impfungen aus dem Impfausweis eintragen (mit Chargennummer)
+• Hinweise in der Übersicht, Abschnitt im Heft-PDF
+• Lässt sich in den Einstellungen abschalten
+Außerdem:
+• Speichern noch zuverlässiger (alles oder nichts)
+• Datenbank-Sicherung vor Updates
+• Viele kleine Verbesserungen

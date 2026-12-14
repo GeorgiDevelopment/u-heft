@@ -1,0 +1,27 @@
+U-Heft
+Copyright (C) 2026 Julius Georgi
+
+Lizenziert unter der GNU General Public License v3.0 oder später (GPL-3.0-or-later), siehe LICENSE.
+
+Fremde Bestandteile in diesem Repository
+-----------------------------------------
+
+PaddleOCR PP-OCRv5 – Texterkennungsmodelle (Android)
+  app/android/app/src/main/assets/ocr/det.onnx, rec.onnx, dict.txt
+  Copyright (c) PaddlePaddle Authors
+  Apache License 2.0, siehe LICENSES/Apache-2.0.txt
+  Offizielle Modelle PP-OCRv5_mobile_det und latin_PP-OCRv5_mobile_rec, nach ONNX umgewandelt (paddle2onnx).
+
+Über Paketverwaltungen eingebunden (nicht in diesem Repository)
+---------------------------------------------------------------
+
+ONNX Runtime (Android, Maven Central) – Copyright (c) Microsoft Corporation, MIT License.
+Dart- und Flutter-Pakete (pub.dev) – jeweils eigene Lizenzen; die App zeigt sie unter
+Einstellungen → Über U-Heft → Open-Source-Lizenzen.
+
+Fachliche Inhalte
+-----------------
+
+Aufbau und Inhalte des Kinderuntersuchungshefts stammen vom Gemeinsamen Bundesausschuss (G-BA). Die App gibt sie nur
+sinngemäß in eigenen Worten wieder; das Heft selbst ist nicht Teil dieses Repositorys. Impfempfehlungen nach der
+STIKO (Robert Koch-Institut).

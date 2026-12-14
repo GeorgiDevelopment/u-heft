@@ -1,0 +1,4 @@
+Mehr Datenschutz
+• Gelöschte Einträge werden endgültig entfernt – frühere Fassungen bleiben nicht erhalten
+• „Kind entfernen“ löscht alle Einträge und Scans des Kindes
+• Zwischendateien von Kamera und Texterkennung werden zuverlässiger aufgeräumt

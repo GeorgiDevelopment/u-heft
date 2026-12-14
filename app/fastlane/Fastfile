@@ -1,0 +1,198 @@
+# Store-Uploads für U-Heft über die APIs von Google Play und App Store Connect.
+# Aufruf über tool/release.sh – das Skript prüft vorher alles und lädt die Zugangsdaten aus
+# ~/.georgi-development/uheft/release.env (Vorlage: tool/release.env.example).
+# Pfade in Aktionen sind relativ zu app/, Ruby-Code (File.read) läuft in app/fastlane.
+# Keine typografischen Anführungszeichen im Fastfile, auch nicht in Kommentaren: fastlane ersetzt sie durch " und warnt.
+
+opt_out_usage
+default_platform(:android)
+
+PLAY_METADATA = "fastlane/metadata/android"
+IOS_METADATA = "fastlane/metadata/ios"
+
+def env!(name)
+  value = ENV[name].to_s.strip
+  UI.user_error!("#{name} fehlt – in ~/.georgi-development/uheft/release.env eintragen") if value.empty?
+  value
+end
+
+def play_key
+  path = env!("PLAY_JSON_KEY_PATH")
+  UI.user_error!("Dienstkonto-Schlüssel nicht gefunden: #{path}") unless File.exist?(path)
+  path
+end
+
+def pubspec_version
+  File.read("../pubspec.yaml")[/^version:\s*([\d.]+)\+(\d+)/] || UI.user_error!("pubspec.yaml: version fehlt")
+  [Regexp.last_match(1), Regexp.last_match(2)]
+end
+
+platform :android do
+  desc "Zugang zur Google Play Developer API prüfen (nur lesend)"
+  lane :check_access do
+    validate_play_store_json_key(json_key: play_key)
+  end
+
+  desc "App Bundle, Mapping und Versionshinweise in einen Test-Track hochladen"
+  lane :upload do
+    track = ENV.fetch("PLAY_TRACK", "internal")
+    # Produktion nie per Skript: dort wird in der Play Console freigegeben.
+    UI.user_error!("Track '#{track}' nicht erlaubt") unless %w[internal alpha beta].include?(track)
+    upload_to_play_store(
+      json_key: play_key,
+      track: track,
+      release_status: ENV.fetch("PLAY_RELEASE_STATUS", "completed"),
+      aab: "build/app/outputs/bundle/release/app-release.aab",
+      mapping: "build/app/outputs/mapping/release/mapping.txt",
+      metadata_path: PLAY_METADATA,
+      skip_upload_apk: true,
+      skip_upload_metadata: true,
+      skip_upload_images: true,
+      skip_upload_screenshots: true,
+    )
+  end
+
+  desc "Release der aktuellen Version von einem Test-Track in einen anderen uebernehmen (ohne neuen Upload)"
+  lane :promote do
+    from = ENV.fetch("PLAY_TRACK", "internal")
+    to = env!("PLAY_PROMOTE_TO")
+    allowed = %w[internal alpha beta]
+    # Produktion nie per Skript.
+    UI.user_error!("Track '#{from}' -> '#{to}' nicht erlaubt") unless allowed.include?(from) && allowed.include?(to) && from != to
+    _, code = pubspec_version
+    upload_to_play_store(
+      json_key: play_key,
+      track: from,
+      track_promote_to: to,
+      version_code: code.to_i,
+      track_promote_release_status: ENV.fetch("PLAY_RELEASE_STATUS", "completed"),
+      skip_upload_apk: true,
+      skip_upload_aab: true,
+      skip_upload_metadata: true,
+      skip_upload_changelogs: true,
+      skip_upload_images: true,
+      skip_upload_screenshots: true,
+    )
+  end
+
+  desc "Store-Eintrag (Texte, Symbol, Grafiken, Screenshots) aktualisieren – ohne neues Release"
+  lane :listing do
+    _, code = pubspec_version
+    # Ohne Track und Versionscode bricht upload_to_play_store ab ('Could not find release for version code').
+    upload_to_play_store(
+      json_key: play_key,
+      track: "internal",
+      version_code: code.to_i,
+      metadata_path: PLAY_METADATA,
+      skip_upload_apk: true,
+      skip_upload_aab: true,
+      skip_upload_changelogs: true,
+    )
+  end
+end
+
+platform :ios do
+  def asc_key
+    app_store_connect_api_key(
+      key_id: env!("ASC_KEY_ID"),
+      issuer_id: env!("ASC_ISSUER_ID"),
+      key_filepath: env!("ASC_KEY_PATH"),
+    )
+  end
+
+  desc "Zugang zur App Store Connect API prüfen und App suchen (nur lesend)"
+  lane :check_access do
+    asc_key
+    app = Spaceship::ConnectAPI::App.find(CredentialsManager::AppfileConfig.try_fetch_value(:app_identifier))
+    if app
+      UI.success("App Store Connect: #{app.name} gefunden (#{app.bundle_id})")
+    else
+      UI.important("App Store Connect: Zugang ok, App noch nicht angelegt – erst in App Store Connect anlegen")
+    end
+  end
+
+  desc "iOS-Build signieren und zu TestFlight hochladen (Versionshinweise aus release_notes.txt)"
+  lane :beta do
+    api_key = asc_key
+    team = env!("IOS_TEAM_ID")
+    bundle_id = CredentialsManager::AppfileConfig.try_fetch_value(:app_identifier)
+    # Manuelle Signatur mit Verteilungszertifikat und App-Store-Profil: Die automatische Signatur archiviert mit einem
+    # Entwicklungsprofil, und das gibt es erst mit einem registrierten Gerät. Zertifikat und privater Schlüssel liegen
+    # außerhalb des Repos; fehlen sie im Schlüsselbund, legt fastlane sie über die API an.
+    signing = File.join(Dir.home, ".georgi-development/uheft/ios-signing")
+    get_certificates(api_key: api_key, output_path: signing)
+    get_provisioning_profile(api_key: api_key, app_identifier: bundle_id, output_path: signing)
+    profile = lane_context[SharedValues::SIGH_NAME]
+    begin
+      update_code_signing_settings(
+        path: "ios/Runner.xcodeproj",
+        use_automatic_signing: false,
+        team_id: team,
+        targets: ["Runner"],
+        build_configurations: ["Release"],
+        code_sign_identity: "Apple Distribution",
+        profile_name: profile,
+      )
+      build_app(
+        workspace: "ios/Runner.xcworkspace",
+        scheme: "Runner",
+        configuration: "Release",
+        export_method: "app-store",
+        export_team_id: team,
+        export_options: { signingStyle: "manual", teamID: team, provisioningProfiles: { bundle_id => profile } },
+        output_directory: "build/ios-release",
+        output_name: "U-Heft.ipa",
+      )
+    ensure
+      # Im Repo bleibt die automatische Signatur für die Entwicklung in Xcode.
+      sh("git", "checkout", "--", "../ios/Runner.xcodeproj/project.pbxproj")
+    end
+    # Wartet, bis Apple den Build verarbeitet hat, und gibt ihn dann auch den externen Testern frei
+    # (neue Versionen gehen dabei automatisch in Apples Beta-Prüfung).
+    upload_to_testflight(
+      api_key: api_key,
+      ipa: "build/ios-release/U-Heft.ipa",
+      **external_testers,
+    )
+  end
+
+  desc "Schon hochgeladenen Build der aktuellen Version den externen Testern freigeben"
+  lane :testers do
+    name, code = pubspec_version
+    upload_to_testflight(
+      api_key: asc_key,
+      distribute_only: true,
+      app_platform: "ios",
+      app_version: name,
+      build_number: code,
+      **external_testers,
+    )
+  end
+
+  def external_testers
+    {
+      changelog: File.read("../#{IOS_METADATA}/de-DE/release_notes.txt"),
+      distribute_external: true,
+      groups: ENV.fetch("TESTFLIGHT_GROUPS", "Externe Tester").split(",").map(&:strip),
+      notify_external_testers: true,
+      submit_beta_review: true,
+      skip_waiting_for_build_processing: false,
+    }
+  end
+
+  desc "Store-Eintrag im App Store aktualisieren (Texte und Screenshots, ohne Binary)"
+  lane :listing do
+    name, = pubspec_version
+    upload_to_app_store(
+      api_key: asc_key,
+      app_version: name,
+      metadata_path: IOS_METADATA,
+      screenshots_path: "fastlane/screenshots/ios",
+      overwrite_screenshots: true,
+      skip_binary_upload: true,
+      submit_for_review: false,
+      run_precheck_before_submit: false,
+      force: true,
+    )
+  end
+end

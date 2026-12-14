@@ -1,0 +1,3 @@
+Stuhlfarbkarte überarbeitet
+• Vergleiche mit der Karte im gelben Heft und halte fest, welches Feld passt – die App bewertet die Farbe nicht mehr selbst
+• Kleinere Textänderungen

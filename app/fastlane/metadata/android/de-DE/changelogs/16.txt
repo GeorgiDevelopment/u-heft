@@ -1,0 +1,3 @@
+Fehlerbehebung: Termine in den Kalender übernehmen
+• „In Kalender übernehmen“ öffnet unter Android wieder deine Kalender-App – auch andere Apps als Google Kalender
+• Findet sich keine Kalender-App, kannst du den Termin als Datei teilen

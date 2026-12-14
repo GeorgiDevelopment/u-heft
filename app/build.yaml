@@ -1,0 +1,13 @@
+targets:
+  $default:
+    builders:
+      drift_dev:
+        options:
+          # Datumswerte als ISO-Text – lesbar und zeitzonenstabil.
+          store_date_time_values_as_text: true
+          named_parameters: true
+          # Schema-Historie für Migrationen: dart run drift_dev make-migrations
+          databases:
+            app_database: lib/core/db/database.dart
+          schema_dir: drift_schemas/
+          test_dir: test/drift/

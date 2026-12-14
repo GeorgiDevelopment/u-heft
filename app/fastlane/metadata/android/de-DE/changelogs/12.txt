@@ -1,0 +1,7 @@
+Termine und Impfungen übersichtlicher
+• Zum nächsten Termin wischen
+• Ausgelassene Untersuchungen bleiben grau sichtbar und lassen sich zurückholen
+• Termine auch nachträglich eintragen oder direkt auslassen
+• Datum oben in jeder Untersuchung direkt ändern
+• Ein Kalender und ein Uhrzeit-Rad für alle Daten
+• Impfungen nach Terminen, umschaltbar auf je Impfstoff

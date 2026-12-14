@@ -1,0 +1,49 @@
+# U-Heft – das gelbe Kinderuntersuchungsheft, digital
+
+Ein privates, nicht kommerzielles Open-Source-Projekt von Julius Georgi – kostenlos, ohne Werbung, ohne Konto und
+ohne Server. Projektseite: [georgidevelopment.github.io/u-heft](https://georgidevelopment.github.io/u-heft/)
+
+Eltern-App (Android und iOS) für das gelbe Kinderuntersuchungsheft des G-BA: U- und Zahnarzt-Untersuchungen mit
+Zeitfenstern und Erinnerungen, Ergebnisse, Impfungen nach dem STIKO-Kalender, Wachstumsverlauf und verschlüsselte Fotos
+der Heftseiten. Die Texterkennung läuft vollständig auf dem Gerät.
+
+> Kein Medizinprodukt, keine Diagnosen. Das Papierheft bleibt das Original.
+
+## Datenschutz
+
+- Alle Daten bleiben verschlüsselt auf dem Handy (SQLite3MultipleCiphers, Schlüssel im Keychain bzw. Keystore).
+- Keine Cloud, keine Google-Dienste, keine Telemetrie. Netzwerk nur für den Familien-Sync direkt zwischen gekoppelten
+  Handys im lokalen Netz.
+- Sicherungen verschlüsselt mit deinem Wiederherstellungscode, in einen Ordner deiner Wahl.
+
+Datenschutzerklärung: [georgidevelopment.github.io/u-heft/datenschutz](https://georgidevelopment.github.io/u-heft/datenschutz/)
+
+## Bauen
+
+```bash
+cd app && flutter pub get && flutter test
+```
+
+```bash
+cd app && flutter run
+```
+
+Voraussetzungen: Flutter 3.50 / Dart 3.13, Xcode 26 (iOS 15.5+), Android SDK (minSdk 24).
+
+## Fehler und Ideen
+
+Fehler und Ideen gern als [Issue](https://github.com/GeorgiDevelopment/u-heft/issues) – bitte ohne Fotos des Hefts,
+Namen oder Messwerte. Pull Requests nehme ich nicht an. Sicherheitslücken bitte vertraulich melden:
+[SECURITY.md](.github/SECURITY.md).
+
+## In English
+
+U-Heft is a free, open-source Flutter app (Android and iOS) for German parents: a digital, encrypted copy of the
+yellow child health booklet (*Kinderuntersuchungsheft*). It works fully offline – no account, no server, no tracking.
+The app is in German. Bug reports are welcome as issues; pull requests are not accepted.
+
+## Lizenz
+
+© 2026 Julius Georgi. U-Heft ist freie Software unter der **GNU General Public License v3.0 oder später**
+(`GPL-3.0-or-later`, siehe [LICENSE](LICENSE)). Fremde Bestandteile: [NOTICE](NOTICE).
+Kein Medizinprodukt; keine Gewährleistung im Rahmen der Lizenz.
