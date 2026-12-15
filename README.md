@@ -42,9 +42,9 @@ Voraussetzungen: Flutter 3.50 / Dart 3.13, Xcode 26 (iOS 15.5+), Android SDK (mi
 ## Fehler und Ideen
 
 Fehler und Ideen gern als [Issue](https://github.com/GeorgiDevelopment/u-heft/issues) – bitte ohne Fotos des Hefts,
-Namen oder Messwerte. Änderungen kannst du als Pull Request vorschlagen; was übernommen wird, entscheide ich. Die
-Bedingungen für Beiträge stehen in der Vorlage, die beim Pull Request erscheint. Sicherheitslücken bitte vertraulich
-melden: [SECURITY.md](.github/SECURITY.md).
+Namen oder Messwerte. Änderungen kannst du gern als Pull Request vorschlagen. Die Bedingungen für Beiträge stehen in
+der Vorlage, die beim Pull Request erscheint. Sicherheitslücken bitte vertraulich melden:
+[SECURITY.md](.github/SECURITY.md).
 
 ## Unterstützen
 
