@@ -9,6 +9,15 @@ der Heftseiten. Die Texterkennung läuft vollständig auf dem Gerät.
 
 > Kein Medizinprodukt, keine Diagnosen. Das Papierheft bleibt das Original.
 
+<p>
+  <img src="site/src/img/screen-1.jpg" width="200" alt="Übersicht mit der nächsten Untersuchung">
+  <img src="site/src/img/screen-2.jpg" width="200" alt="Alle U- und Zahnarzttermine, berechnet aus dem Geburtsdatum">
+  <img src="site/src/img/screen-4.jpg" width="200" alt="Heftseite abfotografieren – Werte werden erkannt">
+  <img src="site/src/img/screen-5.jpg" width="200" alt="Wachstum: Verlauf der Messwerte als Kurve">
+</p>
+
+<sub>Screenshots mit Beispieldaten. Weitere auf der [Projektseite](https://georgidevelopment.github.io/u-heft/).</sub>
+
 ## Datenschutz
 
 - Alle Daten bleiben verschlüsselt auf dem Handy (SQLite3MultipleCiphers, Schlüssel im Keychain bzw. Keystore).
