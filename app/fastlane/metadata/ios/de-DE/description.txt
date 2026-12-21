@@ -55,13 +55,12 @@ Zu zweit am selben Heft
 • Beide Eltern koppeln ihre Handys einmal per QR-Code
 • Danach gleichen sie sich im selben WLAN automatisch ab – direkt von Handy zu Handy, ohne Server und ohne Konto
 • Verschlüsselt, auch die Fotos des Hefts
-• iPhone und Android lassen sich mischen
 
 Deine Daten bleiben bei dir
 • Kein Konto, keine Cloud, kein Server, keine Werbung, keine Analyse
 • Netzwerk nur für den Familien-Sync im eigenen WLAN – nie ins Internet
 • Datenbank und Fotos sind auf dem Gerät verschlüsselt
-• Optional mit Fingerabdruck oder Gerätecode gesperrt
+• Optional mit Face ID, Touch ID oder Gerätecode gesperrt
 
 Kostenlos
 • Keine Werbung, kein Abo, keine In-App-Käufe
