@@ -41,7 +41,7 @@ LAYOUT = """<!DOCTYPE html>
 <a class="skip" href="#inhalt">Zum Inhalt</a>
 <header class="top"><div class="wrap">
   <a class="brand" href="{base}"><img src="{base}img/icon.png" alt="" width="32" height="32">U-Heft</a>
-  <nav aria-label="Seiten"><a href="{base}#android">Testen</a><a href="{base}#hilfe">Hilfe</a><a href="{base}datenschutz/">Datenschutz</a></nav>
+  <nav aria-label="Seiten"><a href="{base}#iphone">App laden</a><a href="{base}#hilfe">Hilfe</a><a href="{base}datenschutz/">Datenschutz</a></nav>
 </div></header>
 <main id="inhalt"><div class="wrap">
 {body}
