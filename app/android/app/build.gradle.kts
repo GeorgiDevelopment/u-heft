@@ -85,5 +85,5 @@ dependencies {
     // Ordner für Sicherungen (Speicherzugriffs-Framework).
     implementation("androidx.documentfile:documentfile:1.1.0")
     // QR-Code der Kopplung lesen (Familien-Sync): reine Java-Bibliothek, offline, Apache 2.0.
-    implementation("com.google.zxing:core:3.5.4")
+    implementation("com.google.zxing:core:3.6.0")
 }
