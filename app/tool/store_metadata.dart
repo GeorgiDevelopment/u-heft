@@ -2,7 +2,7 @@
 //
 // Quelle sind die Play-Texte unter fastlane/metadata/android/de-DE. Daraus
 // werden die gleichlautenden App-Store-Felder erzeugt (Name, Beschreibung ohne
-// HTML, Versionshinweise der aktuellen Version, Datenschutz-URL aus brand.dart).
+// HTML und mit den Abweichungen aus _iosReplacements, Versionshinweise der aktuellen Version, Datenschutz-URL aus brand.dart).
 // Nur im App Store gibt es Untertitel, Schlüsselwörter, Werbetext und
 // Support-URL – die liegen direkt unter fastlane/metadata/ios/de-DE.
 // Geprüft werden auch die Screenshots (tool/store_screenshots.sh): gleiche
@@ -56,7 +56,7 @@ void main(List<String> args) {
 
   final generated = {
     '$_ios/name.txt': '${_read('$_android/title.txt').trim()}\n',
-    '$_ios/description.txt': '${_stripTags(description).trim()}\n',
+    '$_ios/description.txt': '${_iosDescription(description, errors).trim()}\n',
     if (changelog.existsSync()) '$_ios/release_notes.txt': '${changelog.readAsStringSync().trim()}\n',
     '$_ios/privacy_url.txt': '${_brandConstant('privacyUrl')}\n',
   };
@@ -106,6 +106,22 @@ String _read(String path) => File(path).readAsStringSync();
 
 /// Zeichen wie die Stores sie zählen (Unicode-Zeichen, ohne Zeilenende am Schluss).
 int _length(String s) => s.trimRight().runes.length;
+
+/// Bewusste Abweichungen der App-Store-Beschreibung: kein Bezug auf Android, Apples Namen für die Entsperrung.
+const _iosReplacements = {
+  '• iPhone und Android lassen sich mischen\n': '',
+  '• Optional mit Fingerabdruck oder Gerätecode gesperrt': '• Optional mit Face ID, Touch ID oder Gerätecode gesperrt',
+};
+
+String _iosDescription(String description, List<String> errors) {
+  var text = _stripTags(description);
+  for (final MapEntry(key: from, value: to) in _iosReplacements.entries) {
+    if (!text.contains(from)) errors.add('full_description.txt: Text für die iOS-Ersetzung fehlt: ${from.trim()}');
+    text = text.replaceAll(from, to);
+  }
+  if (text.contains('Android')) errors.add('iOS-Beschreibung nennt Android');
+  return text;
+}
 
 String _stripTags(String s) => s.replaceAll(_allowedPlayTags, '');
 

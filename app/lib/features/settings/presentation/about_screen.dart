@@ -1,8 +1,11 @@
+import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 import 'package:uheft/core/brand/brand.dart';
 import 'package:uheft/core/theme/app_theme.dart';
 import 'package:uheft/core/widgets/common.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 class AboutScreen extends StatelessWidget {
   const new({super.key});
@@ -80,26 +83,21 @@ class AboutScreen extends StatelessWidget {
                   title: Text(Brand.publisher),
                   subtitle: Text('Privates, nicht gewerbliches Projekt'),
                 ),
-                const ListTile(leading: Icon(Icons.mail_outline_rounded), title: Text(Brand.supportEmail)),
-                const ListTile(
-                  leading: Icon(Icons.public_rounded),
-                  title: Text('Projektseite'),
-                  subtitle: Text(Brand.websiteUrl),
+                _LinkTile(
+                  icon: Icons.mail_outline_rounded,
+                  title: 'E-Mail schreiben',
+                  label: Brand.supportEmail,
+                  uri: Uri(scheme: 'mailto', path: Brand.supportEmail),
                 ),
-                const ListTile(
-                  leading: Icon(Icons.privacy_tip_outlined),
-                  title: Text('Datenschutz'),
-                  subtitle: Text(Brand.privacyUrl),
-                ),
-                const ListTile(
-                  leading: Icon(Icons.gavel_rounded),
-                  title: Text('Impressum'),
-                  subtitle: Text(Brand.imprintUrl),
-                ),
-                const ListTile(
-                  leading: Icon(Icons.code_rounded),
-                  title: Text('Quellcode (GPL-3.0)'),
-                  subtitle: Text(Brand.sourceUrl),
+                _LinkTile(icon: Icons.public_rounded, title: 'Projektseite', uri: Uri.parse(Brand.websiteUrl)),
+                _LinkTile(icon: Icons.privacy_tip_outlined, title: 'Datenschutz', uri: Uri.parse(Brand.privacyUrl)),
+                _LinkTile(icon: Icons.gavel_rounded, title: 'Impressum', uri: Uri.parse(Brand.imprintUrl)),
+                _LinkTile(icon: Icons.code_rounded, title: 'Quellcode (GPL-3.0)', uri: Uri.parse(Brand.sourceUrl)),
+                _LinkTile(
+                  icon: Icons.star_outline_rounded,
+                  title: 'U-Heft bewerten',
+                  label: _isIOS ? 'Im App Store' : 'Bei Google Play',
+                  uri: Uri.parse(_isIOS ? Brand.appStoreReviewUrl : Brand.playStoreUrl),
                 ),
                 ListTile(
                   leading: const Icon(Icons.article_outlined),
@@ -119,4 +117,37 @@ class AboutScreen extends StatelessWidget {
       ),
     );
   }
+}
+
+bool get _isIOS => defaultTargetPlatform == TargetPlatform.iOS;
+
+/// Öffnet [uri] außerhalb der App (Browser, Mail oder Store). U-Heft selbst lädt nichts aus dem Internet.
+class _LinkTile extends StatelessWidget {
+  const new({required this.icon, required this.title, required this.uri, this.label});
+
+  final IconData icon;
+  final String title;
+  final Uri uri;
+
+  /// Zweite Zeile; ohne Angabe die Adresse.
+  final String? label;
+
+  Future<void> _open(BuildContext context) async {
+    var opened = false;
+    try {
+      opened = await launchUrl(uri, mode: LaunchMode.externalApplication);
+    } on PlatformException {
+      // Keine passende App – Hinweis unten.
+    }
+    if (!opened && context.mounted) showSnack(context, 'Keine passende App zum Öffnen gefunden.');
+  }
+
+  @override
+  Widget build(BuildContext context) => ListTile(
+    leading: Icon(icon),
+    title: Text(title),
+    subtitle: Text(label ?? '$uri'),
+    trailing: const Icon(Icons.open_in_new_rounded, size: 18),
+    onTap: () => _open(context),
+  );
 }

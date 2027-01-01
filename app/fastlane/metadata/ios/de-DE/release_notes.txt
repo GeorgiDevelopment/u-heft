@@ -1,5 +1,3 @@
-Version 1.0 – jetzt quelloffen
-• Der Quellcode ist öffentlich (GPL-3.0), Link unter „Über U-Heft“
-• Mehr Schutz: App-Sperre auch für Screenreader und im App-Umschalter dicht, geteilte PDFs werden sofort gelöscht
-• Familien-Sync robuster; nach einer Neuinstallation wird die alte Kopplung gelöscht
-• Aktualisierte Bausteine
+Kleine Verbesserungen
+• Unter „Über die App“ lassen sich Projektseite, Datenschutz, Impressum, Quellcode und E-Mail jetzt antippen
+• Neu: U-Heft direkt aus der App bewerten

@@ -1,7 +1,7 @@
 name: uheft
 description: "U-Heft – das gelbe Kinderuntersuchungsheft digital. Ein Projekt von Georgi Development."
 publish_to: 'none'
-version: 1.0.0+24
+version: 1.0.1+25
 
 environment:
   sdk: ^3.13.7
@@ -39,6 +39,7 @@ dependencies:
   bonsoir: ^7.1.6
   material_ui: ^1.13.0
   cupertino_ui: ^1.1.8
+  url_launcher: ^6.3.3
 dev_dependencies:
   flutter_test:
     sdk: flutter
@@ -50,6 +51,8 @@ dev_dependencies:
   very_good_analysis: ^11.1.0
   flutter_launcher_icons: ^0.14.4
   flutter_native_splash: ^2.4.8
+  url_launcher_platform_interface: ^2.3.2
+  plugin_platform_interface: ^2.1.8
 
 flutter:
   uses-material-design: true

@@ -17,6 +17,10 @@ abstract final class Brand {
   static const imprintUrl = 'https://georgidevelopment.github.io/u-heft/impressum/';
   static const sourceUrl = 'https://github.com/GeorgiDevelopment/u-heft';
 
+  /// Store-Einträge zum Bewerten (App Store: öffnet direkt das Bewertungsformular).
+  static const appStoreReviewUrl = 'https://apps.apple.com/de/app/id6831211552?action=write-review';
+  static const playStoreUrl = 'https://play.google.com/store/apps/details?id=de.georgidevelopment.uheft';
+
   /// Warmes Gelb des Papierhefts.
   static const heftYellow = Color(0xFFF2C230);
 

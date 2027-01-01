@@ -1,0 +1,3 @@
+Kleine Verbesserungen
+• Unter „Über die App“ lassen sich Projektseite, Datenschutz, Impressum, Quellcode und E-Mail jetzt antippen
+• Neu: U-Heft direkt aus der App bewerten

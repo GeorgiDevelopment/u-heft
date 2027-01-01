@@ -63,9 +63,10 @@ U-Heft zeigt dir auf einen Blick, welche Vorsorgeuntersuchung für dein Kind als
 • Datenbank und Fotos sind auf dem Gerät verschlüsselt
 • Optional mit Fingerabdruck oder Gerätecode gesperrt
 
-<b>Kostenlos</b>
+<b>Kostenlos und quelloffen</b>
 • Keine Werbung, kein Abo, keine In-App-Käufe
 • Alle Funktionen inklusive
+• Der Quellcode ist öffentlich (GPL-3.0)
 
 Hinweis: U-Heft ist eine persönliche Kopie deines Kinderuntersuchungshefts. Die App stellt keine Diagnosen und ersetzt nicht das Gespräch mit deiner Kinderärztin oder deinem Kinderarzt. Sie ist kein offizielles Angebot des Gemeinsamen Bundesausschusses oder einer Krankenkasse. Das gedruckte Heft bleibt das Original.
 

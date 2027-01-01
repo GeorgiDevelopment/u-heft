@@ -28,6 +28,10 @@
 		<false/>
 		<key>CFBundleDevelopmentRegion</key>
 		<string>$(DEVELOPMENT_LANGUAGE)</string>
+		<key>CFBundleLocalizations</key>
+		<array>
+			<string>de</string>
+		</array>
 		<key>CFBundleDisplayName</key>
 		<string>U-Heft</string>
 		<key>CFBundleExecutable</key>
